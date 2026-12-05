@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+emcee
+h5py
+astropy
+tqdm
+corner
